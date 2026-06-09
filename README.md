@@ -1,0 +1,1 @@
+This application is being made to overcome the daily challenges being faced when we refresh the CM2 dashboard. Additional details will be added as and when the web application proceeds.
